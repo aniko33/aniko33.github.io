@@ -1,6 +1,5 @@
 +++
 title = "About"
-date = "0-0-0000"
 +++
 Hi, My aka is Aniko, I am 17 and a **hobbyist programmer** and I want to be a [**cybersecurity researcher**](https://en.wikipedia.org/wiki/Computer_security).
 
