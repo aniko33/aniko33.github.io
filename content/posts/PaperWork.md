@@ -29,7 +29,7 @@ Paperwork is a *Linux* machine. It runs an intranet web page on **port 80** and 
   - [Recon](#recon-1)
   - [Analysis](#analysis-1)
   - [Exploitation](#exploitation-1)
-- [Privilege Escalation](#privilege-escalation)
+- [Root Privilage Escalation](#root-privilage-escalation)
   - [Recon](#recon-2)
   - [Analysis](#analysis-2)
   - [Exploitation](#exploitation-2)
@@ -797,7 +797,7 @@ archivist@paperwork:~$ cat user.txt
 
 We now have a ***stable shell as `archivist`*** — exactly the account the next stage needs.
 
-## Privilege Escalation
+## Root Privilage Escalation
 
 ### Recon
 
