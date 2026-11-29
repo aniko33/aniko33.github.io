@@ -33,7 +33,6 @@ Paperwork is a *Linux* machine. It runs an intranet web page on **port 80** and 
   - [Recon](#recon-2)
   - [Analysis](#analysis-2)
   - [Exploitation](#exploitation-2)
-- [Conclusion](#conclusion)
 
 ## Initial Foothold
 
